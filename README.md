@@ -152,7 +152,7 @@ Stores trained ML models & preprocessing objects:
 
 ---
 
-## 🧰 Optional: Folder for Automation (if you grow it later)
+## 🧰 Optional: Folder for Automation
 
 ```
 automation/
@@ -160,6 +160,6 @@ automation/
  ├── dashboard_updater.py
 ```
 
-(Useful if you learn Airflow or want to schedule ETL pipelines)
+(Useful for Airflow or want to schedule ETL pipelines)
 
 ---
